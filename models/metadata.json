@@ -1,0 +1,15 @@
+{
+  "sklearn": "1.8.0",
+  "labels": [
+    "Kecewa",
+    "Kesal",
+    "Marah",
+    "Netral",
+    "Pasrah",
+    "Rindu",
+    "Sedih",
+    "Senang"
+  ],
+  "context_format": "PESAN: {teks} KONTEKS: {konteks}",
+  "synthetic": true
+}
